@@ -1,0 +1,5 @@
+As 12 imagens desta pasta são ilustrações geradas automaticamente (placeholders).
+Para usar fotos reais, basta substituir os arquivos mantendo os MESMOS nomes:
+joao-pessoa.jpg, tambau.jpg, cabo-branco.jpg, manaira.jpg, bessa.jpg, seixas.jpg,
+jacuma.jpg, coqueirinho.jpg, tambaba.jpg, estacao.jpg, sao-francisco.jpg, lagoa.jpg
+Os nomes são definidos em src/data/*.js.
